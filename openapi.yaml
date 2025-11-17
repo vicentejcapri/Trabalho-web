@@ -1,0 +1,56 @@
+openapi: 3.0.0
+info:
+  title: API de Funcionários (Mock)
+  version: "1.0"
+servers:
+  - url: http://localhost:3333
+paths:
+  /funcionarios:
+    get:
+      summary: Lista todos os funcionários
+      responses:
+        '200':
+          description: Array de funcionários
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Funcionario'
+    post:
+      summary: Cria novo funcionário
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FuncionarioInput'
+      responses:
+        '201':
+          description: Funcionário criado
+  /funcionarios/{id}:
+    get:
+      summary: Busca funcionário por id
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: { type: integer }
+      responses:
+        '200': { description: OK }
+components:
+  schemas:
+    Funcionario:
+      type: object
+      properties:
+        id: { type: integer }
+        nome: { type: string }
+        cargo: { type: string }
+        email: { type: string }
+    FuncionarioInput:
+      type: object
+      properties:
+        nome: { type: string }
+        cargo: { type: string }
+        email: { type: string }
+      required: [nome, cargo, email]

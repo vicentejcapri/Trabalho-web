@@ -1,0 +1,28 @@
+{
+  "funcionarios": [
+    {
+      "id": "2",
+      "nome": "Maria Souza",
+      "cargo": "Designer",
+      "email": "maria@exemplo.com"
+    },
+    {
+      "id": "cb5f",
+      "nome": "vicente capri",
+      "cargo": "CEO",
+      "email": "vicente@gmail.com"
+    },
+    {
+      "id": "4870",
+      "nome": "Pedro teste",
+      "cargo": "Desenvolvedor",
+      "email": "pedro@gmail.com"
+    },
+    {
+      "nome": "123456",
+      "cargo": "asdsadas",
+      "email": "addasas",
+      "id": "1937"
+    }
+  ]
+}
